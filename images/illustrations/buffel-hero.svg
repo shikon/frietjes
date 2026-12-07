@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" fill="none">
+  <!-- Soft warm backdrop -->
+  <circle cx="330" cy="240" r="195" fill="#fff6f8"/>
+  <circle cx="465" cy="125" r="55" fill="#fef3c7"/>
+  <circle cx="155" cy="340" r="42" fill="#fee2e2"/>
+
+  <!-- Storefront / Counter Card -->
+  <rect x="95" y="345" width="450" height="24" rx="12" fill="#2f2f41"/>
+  <rect x="115" y="369" width="410" height="12" rx="6" fill="#e5e7eb"/>
+
+  <!-- Puntzak / Fries Cone (Left-Center) -->
+  <g transform="translate(155, 115)">
+    <!-- Golden Fries -->
+    <rect x="34" y="18" width="16" height="90" rx="6" transform="rotate(-14 34 18)" fill="#f59e0b" stroke="#2f2f41" stroke-width="4"/>
+    <rect x="56" y="6" width="16" height="96" rx="6" transform="rotate(-5 56 6)" fill="#fbbf24" stroke="#2f2f41" stroke-width="4"/>
+    <rect x="82" y="4" width="16" height="98" rx="6" transform="rotate(3 82 4)" fill="#f59e0b" stroke="#2f2f41" stroke-width="4"/>
+    <rect x="106" y="12" width="16" height="92" rx="6" transform="rotate(10 106 12)" fill="#fbbf24" stroke="#2f2f41" stroke-width="4"/>
+    <rect x="128" y="26" width="15" height="82" rx="6" transform="rotate(17 128 26)" fill="#f59e0b" stroke="#2f2f41" stroke-width="4"/>
+    <!-- Cone -->
+    <path d="M22 90 L158 90 L122 232 L58 232 Z" fill="#e5261f" stroke="#2f2f41" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M31 116 L149 116" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+    <circle cx="90" cy="164" r="22" fill="#ffffff"/>
+    <text x="90" y="172" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#e5261f">B</text>
+  </g>
+
+  <!-- Broodje (Right-Center) -->
+  <g transform="translate(325, 200)">
+    <!-- Top bread -->
+    <path d="M12 64 C12 22 52 8 106 8 C160 8 200 22 200 64 Z" fill="#f59e0b" stroke="#2f2f41" stroke-width="4.5" stroke-linejoin="round"/>
+    <!-- Crust highlights -->
+    <path d="M52 34 L72 24 M98 26 L120 26 M146 28 L164 38" stroke="#fff6f8" stroke-width="4" stroke-linecap="round"/>
+    <!-- Fresh lettuce -->
+    <path d="M8 74 Q26 58 44 74 T80 74 T116 74 T152 74 T204 74" stroke="#16a34a" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <!-- Filling -->
+    <rect x="16" y="79" width="180" height="20" rx="10" fill="#e5261f" stroke="#2f2f41" stroke-width="3.5"/>
+    <!-- Cheese / Sauce accent -->
+    <path d="M28 79 L52 94 L76 79 L106 94 L136 79 L166 94 L184 79" fill="#fbbf24" stroke="#2f2f41" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Bottom bread -->
+    <path d="M14 99 L198 99 C198 124 176 134 106 134 C36 134 14 124 14 99 Z" fill="#fbbf24" stroke="#2f2f41" stroke-width="4.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Sauce Cup (Front Left) -->
+  <g transform="translate(115, 290)">
+    <path d="M12 22 L68 22 L60 56 L20 56 Z" fill="#ffffff" stroke="#2f2f41" stroke-width="3.5" stroke-linejoin="round"/>
+    <ellipse cx="40" cy="20" rx="28" ry="8" fill="#fef3c7" stroke="#2f2f41" stroke-width="3.5"/>
+    <circle cx="34" cy="19" r="3" fill="#e5261f"/>
+    <circle cx="47" cy="21" r="2.5" fill="#16a34a"/>
+  </g>
+
+  <!-- Badge Pill -->
+  <g transform="translate(360, 82)">
+    <rect x="0" y="0" width="185" height="52" rx="26" fill="#ffffff" stroke="#e5261f" stroke-width="3"/>
+    <circle cx="28" cy="26" r="10" fill="#e5261f"/>
+    <text x="48" y="32" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#2f2f41">Oude Markt 7</text>
+  </g>
+</svg>

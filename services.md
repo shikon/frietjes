@@ -1,12 +1,10 @@
 ---
-title: Menu
-layout: services
-description: Menu
-intro_image: "images/illustrations/reading.svg"
-intro_image_absolute: true
-intro_image_hide_on_mobile: true
+title: "Menu & Prijzen"
+layout: page
+description: "Doorverwijzing naar de menukaart van Restaria Broodje de Buffel."
+permalink: "/services/"
 ---
 
-# Services that grow with your business
+<meta http-equiv="refresh" content="0; url={{ '/menu/' | relative_url }}">
 
-Aliquam erat volutpat. Morbi nisl tortor, dignissim eget efficitur vel, auctor non felis. Fusce quis viverra mi. Aenean quis massa pretium, ullamcorper nisi eget, hendrerit odio.
+De menukaart is verhuisd naar [Menu &amp; Prijzen]({{ '/menu/' | relative_url }}).

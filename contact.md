@@ -1,17 +1,8 @@
 ---
-title: Contact
+title: "Contact & Openingstijden"
 layout: contact
-description: Contact
+description: "Adres, telefoonnummer, openingstijden en route naar Restaria Broodje de Buffel, Oude Markt 7 in Tilburg."
+permalink: "/contact/"
 ---
 
-Lorem markdownum aequalis strigis. Saetigeri iubeas, vultu huic alvum nondum de obside ut laniavit arbor palmis, cum quin. Rupes vetat videndo, armigerae crimen habet Priamum nec.
-
-| Dag       | Openingstijden  |
-| --------- | --------------- |
-| Maandag   | 10:00 - 20:00   |
-| Tuesday   | 10:00 - 20:00   |
-| Wednesday | 10:00 - 20:00   |
-| Thursday  | 10:00 - 20:00   |
-| Friday    | 10:00 - 20:00   |
-| Saturday  | 10:00 - 20:00   |
-| Zondag    | 10:00 - 20:00   |
+Wil je alvast je bestelling telefonisch doorgeven om snel af te halen, of heb je vragen over ons assortiment of allergenen? Bel ons gerust tijdens openingstijden of kom gezellig langs aan de **Oude Markt 7** in hartje Tilburg.

@@ -1,0 +1,85 @@
+---
+layout: default
+bodyClass: "page-menu"
+---
+
+<div class="intro intro-small">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-12 col-md-8">
+        {{ content }}
+      </div>
+      <div class="col-12 col-md-4 text-md-right mt-2 mt-md-0">
+        {% if site.data.contact.phone %}
+        <a class="button" href="tel:{{ site.data.contact.phone_link }}">Bel &amp; Bestel: {{ site.data.contact.phone }}</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container pb-6">
+  <div class="menu-controls" role="region" aria-label="Zoek en filter in de menukaart">
+    <div class="menu-search-wrap">
+      <label for="menu-search" class="sr-only">Zoek een gerecht of prijs</label>
+      <input
+        type="search"
+        id="menu-search"
+        class="menu-search-input"
+        placeholder="Zoek snel een gerecht (bijv. friet oorlog, broodje, loempia)..."
+        autocomplete="off"
+      />
+      <button type="button" id="menu-search-clear" class="menu-search-clear" hidden aria-label="Zoekopdracht wissen">&times;</button>
+    </div>
+
+    <nav class="menu-filters" aria-label="Categorieën">
+      <a href="#alle" class="menu-filter-btn is-active" data-filter="all">Alles</a>
+      {% for category in site.data.menu.categories %}
+      <a href="#cat-{{ category.id }}" class="menu-filter-btn" data-filter="{{ category.id }}">{{ category.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+
+  <div id="menu-no-results" class="menu-no-results" hidden>
+    <p>Geen gerechten gevonden voor deze zoekopdracht.</p>
+    <button type="button" id="menu-reset-btn" class="button">Toon hele menukaart</button>
+  </div>
+
+  <div class="menu-board">
+    {% for category in site.data.menu.categories %}
+    <section id="cat-{{ category.id }}" class="menu-category" data-category="{{ category.id }}">
+      <div class="menu-category-header">
+        <h2 class="menu-category-title">{{ category.title }}</h2>
+        {% if category.subtitle %}
+        <p class="menu-category-subtitle">{{ category.subtitle }}</p>
+        {% endif %}
+      </div>
+
+      <div class="menu-items-list">
+        {% for item in category.items %}
+        <article class="menu-item" data-search="{{ item.name | downcase }} {{ item.description | downcase }} {{ item.badge | downcase }}">
+          <div class="menu-item-info">
+            <div class="menu-item-title-row">
+              <h3 class="menu-item-name">{{ item.name }}</h3>
+              {% if item.badge %}
+              <span class="menu-badge{% if item.badge == 'Vega' %} menu-badge-vega{% endif %}">{{ item.badge }}</span>
+              {% endif %}
+            </div>
+            {% if item.description %}
+            <p class="menu-item-desc">{{ item.description }}</p>
+            {% endif %}
+          </div>
+          <div class="menu-item-price" aria-label="Prijs {{ item.price }}">{{ item.price }}</div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    {% endfor %}
+  </div>
+
+  {% if site.data.menu.notice %}
+  <div class="menu-notice">
+    <strong>Let op:</strong> {{ site.data.menu.notice }}
+  </div>
+  {% endif %}
+</div>

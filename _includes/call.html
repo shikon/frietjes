@@ -1,19 +1,18 @@
 <div class="call">
   <div class="call-box-top">
     {% if site.data.contact.phone %}
-        <div class="call-phone"><strong>Phone: </strong> {{ site.data.contact.phone }} </div>
+    <div class="call-phone"><strong>Telefoon: </strong><a href="tel:{{ site.data.contact.phone_link }}">{{ site.data.contact.phone }}</a></div>
     {% endif %}
-    {% if site.data.contact.email %}
-    <div class="call-email"><strong>Email: </strong>
-      <a href="mailto:{{ .site.data.contact.email }}">
-        {{ site.data.contact.email }}
-      </a>
-    </div>
+    {% if site.data.contact.address %}
+    <div class="call-address"><strong>Adres: </strong><a href="{{ site.data.contact.maps_url }}" target="_blank" rel="noopener noreferrer">{{ site.data.contact.address }}</a></div>
+    {% endif %}
+    {% if site.data.contact.email and site.data.contact.email != "" %}
+    <div class="call-email"><strong>E-mail: </strong><a href="mailto:{{ site.data.contact.email }}">{{ site.data.contact.email }}</a></div>
     {% endif %}
   </div>
-    {% if include.show_button %}
-      <div class="call-box-bottom">
-        <a href="{{ site.data.contact.contact_button_link }}" class="button">Contact</a>
-      </div>
-    {% endif %}
+  {% if include.show_button %}
+  <div class="call-box-bottom">
+    <a href="{{ site.data.contact.contact_button_link | relative_url }}" class="button">Openingstijden &amp; Route</a>
+  </div>
+  {% endif %}
 </div>

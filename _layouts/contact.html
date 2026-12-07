@@ -1,17 +1,50 @@
 ---
-title: Contact
 layout: default
 bodyClass: "page-contact"
 ---
 
 <div class="container pb-6 pt-6 pt-md-10 pb-md-10">
-    <div class="row justify-content-start">
-        <div class="col-12 col-md-8">
-            <div class="service service-single">
-                <h1 class="title">{{page.title}}</h1>
-                {% include call.html show_button=false %}
-                <div class="content mt-4">{{content}}</div>
-            </div>
+  <div class="row justify-content-start">
+    <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+      <div class="service service-single">
+        <h1 class="title">{{ page.title }}</h1>
+        <div class="content mb-3">{{ content }}</div>
+        {% include call.html show_button=false %}
+
+        <div class="hours-card mt-4">
+          <h2>Openingstijden</h2>
+          <table class="hours-table">
+            <tbody>
+              {% for row in site.data.contact.hours %}
+              <tr{% if row.note and row.note != "" %} class="is-highlight"{% endif %}>
+                <th>{{ row.day }}{% if row.note and row.note != "" %} <span class="hours-note">{{ row.note }}</span>{% endif %}</th>
+                <td>{{ row.time }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
         </div>
+      </div>
     </div>
+
+    <div class="col-12 col-lg-6">
+      <div class="location-card">
+        <h2>Locatie &amp; Route</h2>
+        <p class="location-address"><strong>{{ site.data.contact.business_name }}</strong><br />{{ site.data.contact.address }}</p>
+        <p class="mb-3">Gelegen midden in het centrum van Tilburg, op loopafstand van de Heuvelstraat en het Pieter Vreedeplein.</p>
+        <div class="mb-3">
+          <a class="button" href="{{ site.data.contact.maps_url }}" target="_blank" rel="noopener noreferrer">Route plannen in Google Maps</a>
+        </div>
+        <div class="map-embed">
+          <iframe
+            title="Locatie Restaria Broodje de Buffel op Google Maps"
+            src="{{ site.data.contact.maps_embed_url }}"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>

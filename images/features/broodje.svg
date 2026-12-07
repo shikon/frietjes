@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" fill="none">
+  <circle cx="40" cy="40" r="36" fill="#fff6f8"/>
+  <!-- Top bun -->
+  <path d="M16 40 C16 26 27 20 40 20 C53 20 64 26 64 40 Z" fill="#f59e0b" stroke="#2f2f41" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Sesame / texture lines -->
+  <path d="M29 29 L33 27 M40 26 L44 26 M50 28 L53 30" stroke="#fff6f8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Lettuce wave -->
+  <path d="M14 43 Q20 38 26 43 T38 43 T50 43 T66 43" stroke="#16a34a" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- Filling / tomato & meat -->
+  <rect x="17" y="45" width="46" height="6" rx="3" fill="#e5261f" stroke="#2f2f41" stroke-width="1.8"/>
+  <!-- Bottom bun -->
+  <path d="M16 51 L64 51 C64 58 58 61 40 61 C22 61 16 58 16 51 Z" fill="#fbbf24" stroke="#2f2f41" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

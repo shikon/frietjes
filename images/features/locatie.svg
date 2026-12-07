@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" fill="none">
+  <circle cx="40" cy="40" r="36" fill="#fff6f8"/>
+  <!-- Map pin -->
+  <path d="M40 14 C28.4 14 19 23.4 19 35 C19 49.5 40 67 40 67 C40 67 61 49.5 61 35 C61 23.4 51.6 14 40 14 Z" fill="#e5261f" stroke="#2f2f41" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Clock face inside pin -->
+  <circle cx="40" cy="34" r="11" fill="#ffffff" stroke="#2f2f41" stroke-width="2"/>
+  <path d="M40 28 L40 34 L45 37" stroke="#2f2f41" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

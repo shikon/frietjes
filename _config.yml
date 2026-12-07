@@ -1,37 +1,19 @@
-baseurl: '/'
+baseurl: ""
 url: 'https://debuffel.net'
 permalink: pretty
 title: 'De Buffel'
 
 logo:
   mobile: "images/logo/logo-mobile.svg"
-  mobile_height: "32px"
-  mobile_width: "32px"
+  mobile_height: "30px"
+  mobile_width: "54px"
   desktop: "images/logo/logo.svg"
-  desktop_height: "52px"
-  desktop_width: "195px"
-
-home: 
-  limit_services: 6
+  desktop_height: "42px"
+  desktop_width: "75px"
 
 collections:
-  services:
-    output: true
-    sort_by: weight
   team:
-    output: true
-
-defaults:
-  - scope:
-      path: ""
-      type: "services"
-    values:
-      layout: "service"
-  - scope:
-      path: ""
-      type: "team"
-    values:
-      layout: "team"
+    output: false
 
 sass:
   style: compressed # possible values: nested expanded compact compressed

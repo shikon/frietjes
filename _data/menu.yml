@@ -1,0 +1,163 @@
+# ==============================================================================
+# MENUKAART & PRIJZEN — Restaria Broodje de Buffel
+# ==============================================================================
+# Zo pas je eenvoudig een gerecht of prijs aan:
+# 1. Zoek de juiste categorie hieronder (bijv. "friet", "broodjes", "snacks").
+# 2. Pas bij 'price' de prijs aan (bijv. "€ 3,50").
+# 3. Wil je een nieuw gerecht toevoegen? Kopieer een blokje met '- name:' en
+#    vul 'name', 'description' en 'price' in.
+# 4. Optioneel: zet 'featured: true' om een gerecht ook op de homepagina te tonen,
+#    of voeg 'badge: "Populair"' / 'badge: "Vega"' toe.
+# ==============================================================================
+
+notice: "Onderstaande prijzen zijn richtprijzen ter indicatie. Vraag in de zaak of bel 013 536 3846 voor ons volledige actuele aanbod en dagprijzen."
+
+categories:
+  - id: "friet"
+    title: "Friet & Sauzen"
+    subtitle: "Vers gebakken goudgele friet — ook om mee te nemen in de puntzak of bakje"
+    items:
+      - name: "Verse Friet Normaal"
+        description: "Krokant gebakken verse friet zonder saus"
+        price: "€ 2,80"
+      - name: "Verse Friet Groot"
+        description: "Ruime portie vers gebakken friet"
+        price: "€ 3,60"
+      - name: "Friet met Mayonaise"
+        description: "Friet normaal met romige fritessaus"
+        price: "€ 3,40"
+      - name: "Friet Speciaal"
+        description: "Met mayonaise, curry of tomatenketchup en verse uitjes"
+        price: "€ 3,90"
+        badge: "Populair"
+        featured: true
+      - name: "Friet Oorlog"
+        description: "Met warme satésaus, mayonaise en verse uitjes"
+        price: "€ 4,20"
+        badge: "Populair"
+        featured: true
+      - name: "Friet Satésaus"
+        description: "Overgoten met onze huiswarme pindasaus"
+        price: "€ 3,90"
+      - name: "Gezinszak Friet"
+        description: "Grote zak verse friet voor 3 tot 4 personen"
+        price: "€ 8,50"
+
+  - id: "broodjes"
+    title: "Belegde Broodjes"
+    subtitle: "Al meer dan 20 jaar onze specialiteit — vers afgebakken en rijkelijk belegd"
+    items:
+      - name: "Broodje Gezond"
+        description: "Ham, jonge kaas, ei, verse sla, tomaat, komkommer en saus"
+        price: "€ 4,50"
+        badge: "Populair"
+        featured: true
+      - name: "Broodje Kaas of Ham"
+        description: "Zacht of hard broodje met jonge kaas of achterham"
+        price: "€ 3,50"
+      - name: "Broodje Warm Vlees"
+        description: "Mals varkensvlees met warme satésaus en gebakken uitjes"
+        price: "€ 5,50"
+        badge: "Specialiteit"
+        featured: true
+      - name: "Broodje Mexicano"
+        description: "Pittige mexicano op een vers broodje met saus naar keuze"
+        price: "€ 4,50"
+      - name: "Broodje Shoarma"
+        description: "Gekruid shoarmavlees met frisse sla en knoflooksaus"
+        price: "€ 6,00"
+      - name: "Broodje Frikandel of Kroket"
+        description: "Klassieke snack op een zacht broodje met saus naar keuze"
+        price: "€ 3,80"
+      - name: "Broodje Kip Pikant"
+        description: "Kruidige kipfiletreepjes met chilisaus en frisse garnering"
+        price: "€ 5,20"
+
+  - id: "snacks"
+    title: "Nederlandse Snacks"
+    subtitle: "Alle bekende cafetariaklassiekers, altijd vers uit het vet"
+    items:
+      - name: "Frikandel"
+        description: "De onmisbare klassieker"
+        price: "€ 2,50"
+      - name: "Frikandel Speciaal"
+        description: "Opengeknipt met mayonaise, curry en verse uitjes"
+        price: "€ 3,20"
+      - name: "Rundvleeskroket"
+        description: "Krokante korst met romige rundvleesragout"
+        price: "€ 2,60"
+      - name: "Kaassoufflé"
+        description: "Krokant gepaneerd met gesmolten kaas"
+        price: "€ 2,60"
+        badge: "Vega"
+      - name: "Bamischijf / Nasischijf"
+        description: "Kruidig gekruide bami- of nasischijf"
+        price: "€ 2,70"
+      - name: "Kipcorn"
+        description: "Krokante kip-snack met cornflakeskorst"
+        price: "€ 2,70"
+      - name: "Mexicano"
+        description: "Lekker pittig gekruide gehaktsnack"
+        price: "€ 3,10"
+      - name: "Berehap met Satésaus"
+        description: "Gehaktbal en uienringen op een stokje met warme satésaus"
+        price: "€ 4,20"
+
+  - id: "aziatisch"
+    title: "Aziatische Snacks & Gerechten"
+    subtitle: "Krokante loempia's en Oosterse specialiteiten vers bereid"
+    items:
+      - name: "Vietnamese Loempia"
+        description: "Krokant gebakken loempia met kip en groenten, met chilisaus"
+        price: "€ 3,50"
+        badge: "Populair"
+        featured: true
+      - name: "Mini-Loempia's (6 stuks)"
+        description: "Vegetarische krokante mini-loempia's met zoete chilisaus"
+        price: "€ 3,80"
+        badge: "Vega"
+      - name: "Grote Loempia Speciaal"
+        description: "Grote krokante loempia met spiegelei, ham en saus"
+        price: "€ 5,50"
+      - name: "Krokante Pangsit"
+        description: "Gevulde krokante deegflapjes met zoetzure saus"
+        price: "€ 4,00"
+      - name: "Portie Bami of Nasi met Satésaus"
+        description: "Royale bak vers gebakken bami of nasi met satésaus en atjar"
+        price: "€ 6,50"
+        badge: "Specialiteit"
+        featured: true
+
+  - id: "schotels"
+    title: "Schotels & Maaltijden"
+    subtitle: "Compleet geserveerd met verse friet en frisse salade"
+    items:
+      - name: "Satéschotel"
+        description: "Drie stokjes kipsaté met warme satésaus, friet en salade"
+        price: "€ 11,50"
+      - name: "Shoarmaschotel"
+        description: "Royale portie shoarma met friet, salade en knoflooksaus"
+        price: "€ 12,50"
+      - name: "Bami- of Nasischotel Compleet"
+        description: "Bami of nasi met satéstokje, gebakken ei, kroepoek en atjar"
+        price: "€ 11,00"
+      - name: "Schnitzelschotel"
+        description: "Krokante schnitzel met friet, salade en saus naar keuze"
+        price: "€ 12,00"
+
+  - id: "dranken"
+    title: "Dranken"
+    subtitle: "Koude frisdranken en warme dranken voor onderweg of bij je maaltijd"
+    items:
+      - name: "Blikje Frisdrank (33 cl)"
+        description: "Coca-Cola, Coca-Cola Zero, Fanta, Cassis of Ice Tea"
+        price: "€ 2,50"
+      - name: "Spa Blauw / Spa Rood (50 cl)"
+        description: "Verfrissend bronwater met of zonder koolzuur"
+        price: "€ 2,50"
+      - name: "AA Drink / Fernandes"
+        description: "Sportdrank of exotische frisdrank"
+        price: "€ 2,80"
+      - name: "Koffie of Thee"
+        description: "Vers gezet voor direct of om mee te nemen"
+        price: "€ 2,40"
