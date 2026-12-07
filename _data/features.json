@@ -1,27 +1,27 @@
 [
   {
-    "title": "Verse Friet & Snacks",
-    "description": "Krokant gebakken goudgele friet met een ruime keuze uit Nederlandse snackbarklassiekers én smaakvolle Aziatische snacks.",
+    "title": "Vriendelijk",
+    "description": "Ontdek de vriendelijkheid op je bord bij de Buffel - waar we niet alleen smaken serveren, maar ook glimlachen",
     "image": {
-      "url": "images/features/friet.svg",
+      "url": "images/features/aardig.svg",
       "width": 80,
       "height": 80
     }
   },
   {
-    "title": "Rijkelijk Belegde Broodjes",
-    "description": "Al meer dan 20 jaar bekend in Tilburg om onze vers belegde warme en koude broodjes voor een eerlijke prijs.",
+    "title": "Gezellig",
+    "description": "Ervaar de gezelligheid in elke hap bij de Buffel - waar smaak en sfeer samenkomen voor een onvergetelijke culinaire beleving!.",
     "image": {
-      "url": "images/features/broodje.svg",
+      "url": "images/features/gezellig.svg",
       "width": 80,
       "height": 80
     }
   },
   {
-    "title": "7 Dagen Open op de Oude Markt",
-    "description": "Midden in het centrum van Tilburg op Oude Markt 7. Elke dag van de week geopend om gezellig te eten of snel af te halen.",
+    "title": "Snel",
+    "description": "Snelheid zonder concessies aan smaak - bij de Buffel brengen we je heerlijke gerechten met de snelheid die bij jouw moderne levensstijl past!",
     "image": {
-      "url": "images/features/locatie.svg",
+      "url": "images/features/speed.svg",
       "width": 80,
       "height": 80
     }

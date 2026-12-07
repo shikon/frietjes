@@ -14,7 +14,7 @@ main:
 
 footer:
   - name: "Home"
-    url: "/"
+    url: ""
     weight: 1
   - name: "Menu"
     url: "/menu/"
