@@ -1,27 +1,27 @@
 [
   {
-    "title": "Free Consultation",
-    "description": "New clients receive an obligation free consultation.",
+    "title": "Vriendelijk",
+    "description": "Ontdek de vriendelijkheid op je bord bij de Buffel - waar we niet alleen smaken serveren, maar ook glimlachen",
     "image": {
-      "url": "images/features/noun_branding_1885335.svg",
+      "url": "images/features/aardig.svg",
       "width": 80,
       "height": 80
     }
   },
   {
-    "title": "Certified Accountants",
-    "description": "All members of our team are certified accountants.",
+    "title": "Gezellig",
+    "description": "Ervaar de gezelligheid in elke hap bij de Buffel - waar smaak en sfeer samenkomen voor een onvergetelijke culinaire beleving!.",
     "image": {
-      "url": "images/features/noun_The Process_1885341.svg",
+      "url": "images/features/gezellig.svg",
       "width": 80,
       "height": 80
     }
   },
   {
-    "title": "Tax Compliance",
-    "description": "We stay up to date on the latest changes to the tax code.",
+    "title": "Snel",
+    "description": "Snelheid zonder concessies aan smaak - bij de Buffel brengen we je heerlijke gerechten met de snelheid die bij jouw moderne levensstijl past!",
     "image": {
-      "url": "images/features/noun_3d modeling_1885342.svg",
+      "url": "images/features/speed.svg",
       "width": 80,
       "height": 80
     }
